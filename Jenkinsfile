@@ -1,11 +1,23 @@
-pipeline {git 
-    agent any
+pipeline {
+agent any
 
-    stages {
-        stage('Build and Test') {
-<<<<<<< HEAD
-         stage('Display Name') {
-   System.out.println("Student Name: Arun");
-System.out.println("Register Number: 101");
-System.out.println("Marks: 75");
-System.out.println("Result: PASS");
+stages {
+    stage('Build and Test') {
+        steps {
+            bat 'mvn clean package'
+        }
+    }
+
+    stage('Display Name') {
+        steps {
+            echo 'STUDENT MANAGEMENT SYSTEM'
+            echo '-------------------------'
+            echo 'Student Name: Arun'
+            echo 'Register Number: 101'
+            echo 'Marks: 75'
+            echo 'Result: PASS'
+        }
+    }
+}
+
+}
