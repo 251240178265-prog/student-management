@@ -1,4 +1,4 @@
-pipeline {
+pipeline {git 
     agent any
 
     stages {
